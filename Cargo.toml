@@ -1,0 +1,12 @@
+[package]
+name = "render-tiles"
+version = "0.1.0"
+edition = "2024"
+# Cargo.toml
+[dependencies]
+pmtiles = "0.10"
+tokio = { version = "1", features = ["full"] }
+reqwest = "0.12"
+image = "0.25"
+tiny-skia = "0.11"    # 2D rasterizer, pure Rust
+mvt = "0.8"           # MVT decoder
